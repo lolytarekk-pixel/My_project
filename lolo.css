@@ -1,0 +1,18 @@
+
+ h1{color: yellow; font-size: xx-large;}
+
+ div{
+    width: 30%;
+    display:inline-block;
+ }
+
+ .x{
+    background-color: blue;
+ }
+
+ .y{
+    background-color: blueviolet;
+ }
+.z{
+    background-color: brown;
+}
